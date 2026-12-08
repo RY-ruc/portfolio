@@ -6,7 +6,7 @@ window.PROJECTS = [
     "sub": "다크 판타지 캐릭터",
     "cat": "Character",
     "thumb": "img/hunter/01.jpg",
-    "period": "15주",
+    "period": "약 15주",
     "stats": "Tris 131,797 · Faces 113,851 · Verts 69,837",
     "tools": [
       "Unreal Engine",
