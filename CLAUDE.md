@@ -18,13 +18,13 @@
 - `img/`의 파일은 웹용으로 자르고 압축한 사본. 원본 PPT와 원본 이미지는 이 폴더에 없음.
 
 ## 확인이 필요한 것 (추측해서 채우지 말 것)
-- `Hunter`는 임시 제목. 정식 이름, 작업 기간·시간. (사용 툴은 확정: Unreal Engine, ZBrush, Blender, 3ds Max, Substance Painter)
-- Packed 텍스처의 채널 구성 (섹션 제목의 Base / Normal / Packed 분류 확인).
+- `Hunter`는 임시 제목. 정식 이름, 작업 시간 (사용자 집 대시보드에서 확인 예정). 확정: 기간 15주, 툴 Unreal Engine·ZBrush·Blender·3ds Max·Substance Painter.
 - NOAH 키 아트·인게임 화면, 나비섬 에셋의 본인 담당 범위.
 - 외부 에셋 사용 여부와 출처.
 - 연락처.
 
 ## 반영함
+- Hunter 텍스처 섹션: Base / Normal / ORM (3장 순서 그대로).
 - 모바일(860px 이하)에서 작품 정보를 이미지 위로 올림.
 
 ## 보완 제안 (아직 반영 안 됨)

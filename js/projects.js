@@ -6,6 +6,7 @@ window.PROJECTS = [
     "sub": "다크 판타지 캐릭터",
     "cat": "Character",
     "thumb": "img/hunter/01.jpg",
+    "period": "15주",
     "stats": "Tris 131,797 · Faces 113,851 · Verts 69,837",
     "tools": [
       "Unreal Engine",
@@ -47,7 +48,7 @@ window.PROJECTS = [
         ]
       ],
       [
-        "Texture · Head (Base / Normal / Packed)",
+        "Texture · Head (Base / Normal / ORM)",
         [
           {
             "cols": 3,
@@ -60,7 +61,7 @@ window.PROJECTS = [
         ]
       ],
       [
-        "Texture · Gear (Base / Normal / Packed)",
+        "Texture · Gear (Base / Normal / ORM)",
         [
           {
             "cols": 3,
@@ -73,7 +74,7 @@ window.PROJECTS = [
         ]
       ],
       [
-        "Texture · Armor (Base / Normal / Packed)",
+        "Texture · Armor (Base / Normal / ORM)",
         [
           {
             "cols": 3,
