@@ -1,0 +1,35 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0e0e10;color:#e8e8ea;font:15px/1.6 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:20px 16px;border-bottom:1px solid #232327}
+header b{letter-spacing:.14em}
+header small{display:block;color:#8d8d96}
+nav button{padding:6px 12px;border-radius:99px;color:#8d8d96}
+nav button[aria-pressed=true]{background:#e8e8ea;color:#0e0e10}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,380px),1fr));gap:4px;padding:4px}
+.card{position:relative;aspect-ratio:1;overflow:hidden;background:#17171a}
+.card img{height:100%;object-fit:cover;transition:transform .4s}
+.card span{position:absolute;inset:auto 0 0;padding:28px 10px 8px;background:linear-gradient(#0000,#000d);font-weight:600;color:#fff}
+.card small{display:block;color:#bbb;font-weight:400}
+.card:hover img{transform:scale(1.05)}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;max-width:1500px;margin:auto;padding:16px}
+@media(max-width:860px){.work{grid-template-columns:minmax(0,1fr);padding:8px}.work aside{order:-1;padding:8px 4px 0}}
+.row{display:grid;gap:6px;margin-bottom:6px;align-items:start}
+.row img{cursor:zoom-in;background:#17171a}
+.c1{grid-template-columns:minmax(0,1fr)}
+.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+h3{margin:28px 0 8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8d8d96}
+aside{align-self:start;padding:8px}
+h1{font-size:24px;line-height:1.3}
+dt{margin-top:16px;font-size:12px;color:#8d8d96}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tags i{font-style:normal;font-size:12px;border:1px solid #34343a;border-radius:4px;padding:2px 8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:24px;padding-top:12px;border-top:1px solid #232327}
+#box{position:fixed;inset:0;background:#000f;display:none;place-items:center;cursor:zoom-out;z-index:9}
+#box img{max-width:96vw;max-height:92vh;width:auto}
+footer{padding:32px 16px;color:#8d8d96;text-align:center;font-size:13px}
